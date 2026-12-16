@@ -1,1 +1,2 @@
-replicas: 0
+app: paymenta-api
+replicas: 2
